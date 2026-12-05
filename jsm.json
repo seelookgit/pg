@@ -1,5 +1,5 @@
 {
-  "spider": "./pg.jar;md5;3eaec8e1ea7117009faa08dedda0e79a",
+  "spider": "./pg.jar;md5;af701d8174b8ceeb7aecbccb215f9dd5",
   "lives": [
     {
       "name": "iptv",
@@ -20,7 +20,7 @@
   "sites": [
     {
       "key": "配置中心",
-      "name": "20261130-1613",
+      "name": "20261204-2241",
       "type": 3,
       "api": "csp_Config",
       "searchable": 0,
@@ -227,7 +227,7 @@
       "quickSearch": 1,
       "changeable": 0,
       "hide": 1,
-      "ext": "./lib/tokenm.json$$$https://tv.214521.xyz$$$noproxy$$$1$$$./lib/wogg.json$$$WOGG"
+      "ext": "./lib/tokenm.json$$$https://yydsys.de5.net$$$noproxy$$$1$$$./lib/wogg.json$$$WOGG"
     },
     {
       "key": "欧哥",
